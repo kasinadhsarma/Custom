@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE background SYSTEM "gnome-wp-list.dtd">
+<background>
+  <starttime>
+    <year>2025</year>
+    <month>01</month>
+    <day>01</day>
+    <hour>06</hour>
+    <minute>00</minute>
+    <second>00</second>
+  </starttime>
+
+  <!-- Morning: Early Alex (6:00 AM) -->
+  <static>
+    <duration>3600.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-1.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-1.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-2.jpg</to>
+  </transition>
+
+  <!-- Morning: Mid Alex (7:00 AM) -->
+  <static>
+    <duration>3600.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-2.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-2.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-3.jpg</to>
+  </transition>
+
+  <!-- Morning: Late Alex (8:00 AM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-3.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-3.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-4.jpg</to>
+  </transition>
+
+  <!-- Afternoon: Early Alex (10:00 AM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-4.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-4.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-5.jpg</to>
+  </transition>
+
+  <!-- Afternoon: Mid Alex (12:00 PM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-5.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-5.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-6.jpg</to>
+  </transition>
+
+  <!-- Afternoon: Late Alex (2:00 PM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-6.jpg</file>
+  </static>
+  <transition>
+    <duration>1200.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-6.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiDino/LofiDino-1.jpg</to>
+  </transition>
+
+  <!-- Evening: Early Dino (4:00 PM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiDino/LofiDino-1.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiDino/LofiDino-1.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiDino/LofiDino-2.jpg</to>
+  </transition>
+
+  <!-- Evening: Mid Dino (6:00 PM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiDino/LofiDino-2.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiDino/LofiDino-2.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiDino/LofiDino-3.jpg</to>
+  </transition>
+
+  <!-- Night: Early Dino (8:00 PM) -->
+  <static>
+    <duration>7200.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiDino/LofiDino-3.jpg</file>
+  </static>
+  <transition>
+    <duration>600.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiDino/LofiDino-3.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiDino/LofiDino-4.jpg</to>
+  </transition>
+
+  <!-- Night: Deep Dino (10:00 PM - 6:00 AM) -->
+  <static>
+    <duration>28800.0</duration>
+    <file>/home/kasinadhsarma/Custom/LofiDino/LofiDino-4.jpg</file>
+  </static>
+  <transition>
+    <duration>1200.0</duration>
+    <from>/home/kasinadhsarma/Custom/LofiDino/LofiDino-4.jpg</from>
+    <to>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-1.jpg</to>
+  </transition>
+
+</background>

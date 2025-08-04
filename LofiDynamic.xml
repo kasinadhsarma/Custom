@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <!-- Morning: Lofi Alex Series (6:00-12:00) -->
+  <wallpaper deleted="false">
+    <name>Lofi Dynamic - Morning Alex</name>
+    <filename>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-1.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#87CEEB</pcolor>
+    <scolor>#4682B4</scolor>
+  </wallpaper>
+  
+  <!-- Afternoon: Lofi Alex Series (12:00-18:00) -->
+  <wallpaper deleted="false">
+    <name>Lofi Dynamic - Afternoon Alex</name>
+    <filename>/home/kasinadhsarma/Custom/LofiAlex/LofiAlex-3.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#FFB347</pcolor>
+    <scolor>#FF8C00</scolor>
+  </wallpaper>
+  
+  <!-- Evening: Lofi Dino Series (18:00-22:00) -->
+  <wallpaper deleted="false">
+    <name>Lofi Dynamic - Evening Dino</name>
+    <filename>/home/kasinadhsarma/Custom/LofiDino/LofiDino-2.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#9370DB</pcolor>
+    <scolor>#4B0082</scolor>
+  </wallpaper>
+  
+  <!-- Night: Lofi Dino Series (22:00-6:00) -->
+  <wallpaper deleted="false">
+    <name>Lofi Dynamic - Night Dino</name>
+    <filename>/home/kasinadhsarma/Custom/LofiDino/LofiDino-4.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#191970</pcolor>
+    <scolor>#000080</scolor>
+  </wallpaper>
+</wallpapers>

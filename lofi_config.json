@@ -1,0 +1,72 @@
+{
+  "time_schedule": {
+    "morning": {
+      "start": 6,
+      "end": 12,
+      "collection": "alex",
+      "mood": "energetic",
+      "transition_duration": 600
+    },
+    "afternoon": {
+      "start": 12,
+      "end": 16,
+      "collection": "alex",
+      "mood": "productive",
+      "transition_duration": 600
+    },
+    "evening": {
+      "start": 16,
+      "end": 20,
+      "collection": "dino",
+      "mood": "relaxed",
+      "transition_duration": 1200
+    },
+    "night": {
+      "start": 20,
+      "end": 6,
+      "collection": "dino",
+      "mood": "calm",
+      "transition_duration": 1800
+    }
+  },
+  "ambient_config": {
+    "enabled": true,
+    "brightness_threshold": 50,
+    "sensitivity": 5,
+    "auto_switch": true,
+    "bright_environment": {
+      "collection": "alex",
+      "bias": 0.7
+    },
+    "dark_environment": {
+      "collection": "dino",
+      "bias": 0.8
+    }
+  },
+  "display_settings": {
+    "default_mode": "time",
+    "update_interval": 300,
+    "transition_effects": true,
+    "preview_mode": false
+  },
+  "collections": {
+    "alex": {
+      "name": "Lofi Alex",
+      "description": "Energetic and productive vibes",
+      "mood_tags": ["energetic", "productive", "bright", "active"],
+      "preferred_times": ["morning", "afternoon"]
+    },
+    "dino": {
+      "name": "Lofi Dino",
+      "description": "Relaxed and calm atmosphere",
+      "mood_tags": ["relaxed", "calm", "cozy", "peaceful"],
+      "preferred_times": ["evening", "night"]
+    }
+  },
+  "advanced": {
+    "weather_integration": false,
+    "activity_detection": false,
+    "focus_mode": false,
+    "weekend_schedule": "relaxed"
+  }
+}
